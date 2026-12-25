@@ -37,3 +37,8 @@
 - [ ] English で「About this app」「Open source licenses」が英語で開く。どちらの言語でも他社の製品名が出ていない
 - [ ] アプリを閉じて開き直す → 選んだ言語のまま（「Windows に合わせる」に戻すと Windows の表示言語に従う）
 - [ ] MSIX を入れた英語の Windows で、スタートメニューの名前が「Share Check」、日本語の Windows では「共有前かんたんチェック」
+
+## GitHub の Releases の ZIP
+
+1. Releases から `share-check-<版>-win64.zip` をダウンロードし、`.sha256` の値と `Get-FileHash` の結果が同じ
+2. 新しいフォルダーに展開し、LICENSE が入っている。`share-check.exe` をダブルクリックすると起動し、アプリに出る版がリリースの版と同じ
