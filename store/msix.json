@@ -1,0 +1,23 @@
+{
+  "_note": "MSIX の ID。Partner Center →「製品 ID」ページの値（2026-12-22 に名前を予約・Store ID 9P4F557075W8）。秘密情報ではない",
+  "identityName": "hashito.57013AEBCD4C9",
+  "publisher": "CN=C795C21A-10BF-4CE2-964B-7BE1624C65BA",
+  "publisherDisplayName": "hashito",
+  "version": "0.2.0.0",
+  "_noteVersion": "MSIX の版。tauri.conf.json の version（0.2.0）と同じ数字にする（build-msix.ps1 が食い違いを止める）",
+  "displayName": "共有前かんたんチェック",
+  "description": "表計算・プレゼン・文書ファイルに残った作成者の名前や見えない中身を調べて、消したコピーを作ります。",
+  "_noteLocalized": "言語ごとの表示名と説明。ja-JP が既定。en-US の表示名は Partner Center で予約した名前と一致させる",
+  "localized": {
+    "ja-JP": {
+      "displayName": "共有前かんたんチェック",
+      "description": "表計算・プレゼン・文書ファイルに残った作成者の名前や見えない中身を調べて、消したコピーを作ります。"
+    },
+    "en-US": {
+      "displayName": "Share Check",
+      "description": "Checks spreadsheet, presentation and document files for leftover author names and hidden content, and makes a copy with them removed."
+    }
+  },
+  "storeId": "9P4F557075W8",
+  "packageFamilyName": "hashito.57013AEBCD4C9_atg2z9t5n3pwc"
+}

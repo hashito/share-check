@@ -1,0 +1,20 @@
+{
+  "name": "share-check",
+  "private": true,
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "共有前かんたんチェック — 表計算・プレゼン・文書ファイルに残った作成者名や隠し情報を調べて、消したコピーを作る Windows アプリ",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build --no-bundle",
+    "icon": "tauri icon src-tauri/icons/app-icon.svg",
+    "build:msix": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-msix.ps1",
+    "licenses": "node scripts/gen-licenses.mjs",
+    "screenshots": "node scripts/store-screenshots.mjs",
+    "test": "node scripts/gen-licenses.mjs --check && node --test tests/ui.test.mjs && cargo test --manifest-path src-tauri/Cargo.toml",
+    "test:office": "powershell -NoProfile -ExecutionPolicy Bypass -File tests/office-roundtrip.ps1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

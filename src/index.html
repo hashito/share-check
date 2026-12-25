@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>共有前かんたんチェック</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <img src="app-icon.svg" alt="" width="34" height="34" />
+      <div>
+        <h1 data-i18n="appName">共有前かんたんチェック</h1>
+        <p data-i18n="tagline">ファイルを人に渡す前に、残っている名前や見えない中身を確かめます</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn" id="add" data-i18n="pickFiles">ファイルを選ぶ</button>
+        <button class="btn ghost" id="clear" data-i18n="clearList" hidden>一覧を空にする</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="drop" id="drop">
+        <div class="drop-inner">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h14l8 8v28H14z" fill="#fff" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M28 6v8h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M25 22v12m-5-5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h2 data-i18n="dropTitle">ここにファイルをドラッグ</h2>
+          <p data-i18n="dropText">表計算（.xlsx）・プレゼン（.pptx）・文書（.docx）に対応。フォルダごとでも大丈夫です</p>
+          <button class="btn primary" id="pick" data-i18n="pickFiles">ファイルを選ぶ</button>
+        </div>
+        <ul class="points">
+          <li data-i18n-html="point1"><strong>何を調べる？</strong>作成者・最終更新者の名前、保存したフォルダの場所、隠したシートや行、発表者ノート、コメント、変更履歴など</li>
+          <li data-i18n-html="point2"><strong>どうなる？</strong>消せるものは、消した「共有用のコピー」を作ります。元のファイルは書き換えません</li>
+          <li data-i18n-html="point3"><strong>安心して使える？</strong>ファイルはこのパソコンの中だけで調べます。インターネットには送りません</li>
+        </ul>
+      </section>
+      <section id="list" class="list" hidden></section>
+    </main>
+
+    <footer class="foot">
+      <button class="link" id="about" data-i18n="about">このアプリについて</button>
+      <button class="link" id="lic" data-i18n="licenses">オープンソース ライセンス</button>
+      <label class="lang"><span data-i18n="langLabel">表示言語</span>
+        <select id="lang">
+          <option value="ja">日本語</option>
+          <option value="en">English</option>
+          <option value="auto" data-i18n="langAuto">Windows に合わせる</option>
+        </select>
+      </label>
+    </footer>
+
+    <dialog id="dlg">
+      <form method="dialog"><button class="x" data-i18n-aria="close" aria-label="閉じる">×</button></form>
+      <div id="dlg-body"></div>
+    </dialog>
+
+    <div class="dropping" id="dropping" hidden><p data-i18n="dropping">ここで離すと調べます</p></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

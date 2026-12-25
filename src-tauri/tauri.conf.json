@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "共有前かんたんチェック",
+  "version": "0.2.0",
+  "identifier": "jp.hashito.sharecheck",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "共有前かんたんチェック",
+        "width": 960,
+        "height": 700,
+        "minWidth": 720,
+        "minHeight": 520,
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "publisher": "株式会社ハシトシステム",
+    "copyright": "© 2026 株式会社ハシトシステム (Hashito System Inc.)",
+    "homepage": "https://hashitosystem.com/",
+    "shortDescription": "渡す前に、ファイルに残った名前や隠し情報をチェック"
+  }
+}

@@ -1,0 +1,30 @@
+[package]
+name = "share-check"
+version = "0.2.0"
+description = "共有前かんたんチェック"
+authors = ["株式会社ハシトシステム"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "share_check_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Office Open XML（ZIP + XML）を読み書きする。圧縮方式は deflate だけ（Office が使うのはこれと無圧縮）
+zip = { version = "9.10", default-features = false, features = ["deflate"] }
+quick-xml = "0.43"
+# ファイルを選ぶダイアログ（Windows 標準のダイアログを呼ぶ）
+rfd = { version = "0.18", default-features = false }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
